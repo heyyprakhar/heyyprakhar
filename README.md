@@ -1,69 +1,66 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,100:164E63&height=175&section=header&text=Prakhar%20Verma&fontSize=42&fontColor=EAF4F4&animation=fadeIn&fontAlignY=38&desc=APPLICATION%20SECURITY%20%7C%20OFFENSIVE%20SECURITY&descSize=14&descColor=9BBFC3&descAlignY=60" width="100%" alt="Prakhar Verma" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:163D50&height=165&section=header&text=Prakhar%20Verma&fontSize=40&fontColor=E6EDF3&animation=fadeIn&fontAlignY=38&desc=Application%20Security%20%7C%20Offensive%20Security&descSize=14&descColor=9AAEBB&descAlignY=60" width="100%" alt="Prakhar Verma" />
 
-<!-- Typing animation -->
+<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1200&color=70C9C0&center=true&vCenter=true&width=550&lines=Web+Application+Security;API+Security+%26+Penetration+Testing;Secure+Code+Review;DevSecOps+%26+Cloud+Security" alt="Cybersecurity focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3500&pause=1400&color=79B8C8&center=true&vCenter=true&width=480&lines=Web+Application+Security;API+Security;Penetration+Testing;Secure+Code+Review;DevSecOps+%26+Cloud+Security" alt="Areas of interest" />
 </p>
 
 <!-- Portfolio -->
 <p align="center">
   <a href="https://heyyprakhar.github.io/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-70C9C0?style=for-the-badge&logo=githubpages&logoColor=101820" alt="Explore Portfolio" />
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-1F3A46?style=for-the-badge&labelColor=101820&logoColor=9CCAD2" alt="Explore My Portfolio" />
   </a>
 </p>
 
 ---
 
-### `whoami`
+### About
 
-Application Security enthusiast focused on discovering vulnerabilities, understanding attack surfaces, and building more secure applications.
+Application Security enthusiast interested in discovering vulnerabilities, understanding attack surfaces, and improving application security.
 
-Interested in:
-
+**Focus Areas**
 - Web Application & API Security
 - Vulnerability Assessment & Penetration Testing
 - Secure Code Review
-- SAST / DAST / SCA
+- SAST, DAST & SCA
 - DevSecOps & CI/CD Security
-- AWS & Cloud Security
+- AWS Cloud Security
 
-### `toolkit`
+### Technologies & Tools
+
+**Development & Infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,bash,flask,aws,docker,terraform,githubactions&theme=dark" alt="Technical toolkit" />
+  <img src="https://skillicons.dev/icons?i=python,bash,flask,aws,docker,terraform,githubactions&theme=dark" alt="Technologies" />
 </p>
 
+**Security & Testing**
+
 <p>
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-252525?style=flat-square&logo=burpsuite&logoColor=E68A55" />
   <img src="https://img.shields.io/badge/Caido-252525?style=flat-square" />
-  <img src="https://img.shields.io/badge/Semgrep-2DCCAE?style=flat-square" />
-  <img src="https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=flat-square" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Semgrep-252525?style=flat-square" />
+  <img src="https://img.shields.io/badge/OWASP%20ZAP-252525?style=flat-square" />
+  <img src="https://img.shields.io/badge/Trivy-252525?style=flat-square" />
+  <img src="https://img.shields.io/badge/Pytest-252525?style=flat-square&logo=pytest&logoColor=79B8C8" />
 </p>
 
-### `featured_project`
+### Featured Project
 
 **SecureShip**
 
-A vulnerable and hardened Flask API security lab.
+A Flask API security lab focused on:
 
-- Application vulnerability assessment
-- Secure implementation and remediation
+- Vulnerability assessment and security testing
+- Secure coding and remediation
 - Automated security testing
-- CI/CD pipeline security checks
+- CI/CD pipeline security
 
 ---
 
 <p align="center">
-  <a href="https://heyyprakhar.github.io/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-heyyprakhar.github.io-164E63?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
+  <sub>Research · Learn · Build · Secure</sub>
 </p>
 
-<p align="center">
-  <sub>Research. Break. Understand. Secure.</sub>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:101820&height=85&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:163D50,100:0D1117&height=75&section=footer" width="100%" alt="" />
